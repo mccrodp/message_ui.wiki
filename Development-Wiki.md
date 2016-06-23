@@ -1,5 +1,7 @@
 ## Development Tasks
 
+### Overview
+
 * Resolve all issues in issue queue: https://github.com/mccrodp/message_ui/issues
 * Go through all `@todo` items in code: https://github.com/mccrodp/message_ui
 
@@ -10,3 +12,8 @@
 1. Get `drupalPostForm` call working in MessageUiPermissions test
 1. Get travis running tests properly again
 1. Get all tests showing green
+
+### To Do
+Get actions working in a more D8 best practice
+Get arguments on tab displaying on edit form (`buildForm()`) as in D7
+Get arguments / tokens on save (`save()`)
